@@ -1,7 +1,25 @@
 Iteration 1
 
 * Main page, full layout
-* Ability to create simple templates with just text (or markdown, if you can)
+* Ability to create simple templates with just text (markdown and attachments upload, if you can)
 * Ability to create entries for templates 
+   * heading is current day
    * simple preview pic is automatically generated
+* Ability to edit entries if pencil button pressed
 * Guest mode, saving templates and entries to localstorage
+* app is deployed 
+
+Iteration 2 
+
+* Authentification: 
+   * If guest created something, he can save it in his account by creating gone
+   * login and sign up pages (or windows)
+* Backend, database
+* Smarter editor
+* pick color style theme for template
+   * colored little circle mark
+   * Auto generated images depend on the theme
+* Attached images can become preview for entries
+
+  
+   
