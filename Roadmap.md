@@ -1,4 +1,4 @@
-Iteration 1
+## Iteration 1
 
 * Main page, full layout
 * Ability to create simple templates with just text (markdown and attachments upload, if you can)
@@ -9,7 +9,7 @@ Iteration 1
 * Guest mode, saving templates and entries to localstorage
 * app is deployed 
 
-Iteration 2 
+## Iteration 2 
 
 * Authentification: 
    * If guest created something, he can save it in his account by creating gone
