@@ -20,7 +20,7 @@
    * colored little circle mark
    * Auto generated images depend on the theme
 * Attached images can become preview for entries
-* Google Lighthouse and other performance
+* Performance improvement with Google Lighthouse and other tools
 * a11y
 
 
