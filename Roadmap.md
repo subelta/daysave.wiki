@@ -18,6 +18,7 @@
    * login and sign up pages (or windows)
 * Backend, database
 * Smarter editor
+* Show last changes date
 * pick color style theme for template
    * colored little circle mark
    * Auto generated images depend on the theme
