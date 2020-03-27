@@ -1,7 +1,7 @@
 ## Iteration 1
 
 * Main page, full layout
-* Ability to create simple templates with just text (markdown and attachments upload, if you can)
+* Ability to create simple templates for text-only entries (markdown and attachments upload, if you can)
 * Ability to create entries for templates 
    * heading is current day
    * simple preview pic is automatically generated
