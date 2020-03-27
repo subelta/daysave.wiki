@@ -19,6 +19,7 @@
 * Backend, database
 * Smarter editor
 * Show last changes date
+* Entry preview text (if first in entry comes table or other not convertable to text entity, write 'table smth')
 * pick color style theme for template
    * colored little circle mark
    * Auto generated images depend on the theme
