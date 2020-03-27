@@ -8,6 +8,7 @@
 * Ability to edit entries if pencil button pressed
 * Ability to delete the template with all it's entries
 * Ability to delete individual entries
+* Simple manually mapped color system with main colors to chose from limited amount
 * Guest mode, saving templates and entries to localstorage
 * ✅~~app is deployed~~
 
