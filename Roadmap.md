@@ -6,6 +6,8 @@
    * heading is current day
    * simple preview pic is automatically generated
 * Ability to edit entries if pencil button pressed
+* Ability to delete the template with all it's entries
+* Ability to delete individual entries
 * Guest mode, saving templates and entries to localstorage
 * app is deployed 
 
