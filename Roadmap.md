@@ -12,7 +12,7 @@
 ## Iteration 2 
 
 * Authentification: 
-   * If guest created something, he can save it in his account by creating gone
+   * If guest created something, he can save it in his account by creating one
    * login and sign up pages (or windows)
 * Backend, database
 * Smarter editor
