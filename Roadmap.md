@@ -21,9 +21,9 @@
 * Smarter editor
 * Show last changes date
 * Entry preview text (if first in entry comes table or other not convertable to text entity, write (for table) 'table smth')
-* pick color style theme for template
-   * colored little circle mark
+* enhance style theme picking
    * Auto generated images depend on the theme
+   * more colors, algorithm instead of mapping
 * Attached images can become preview for entries
 * Performance improvement with Google Lighthouse and other tools
 * a11y
