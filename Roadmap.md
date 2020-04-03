@@ -5,6 +5,7 @@ What can the app do:
 * Ability to create entries for templates 
    * heading is current day by default
 * Ability to edit entries if pencil button pressed
+* Ability to edit template name and color
 * Ability to delete the template with all it's entries
 * Ability to delete individual entries
 * Ability to choose color system by main colors from limited amount
