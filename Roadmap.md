@@ -10,7 +10,10 @@ What can the app do:
 * Ability to choose color system by main colors from limited amount
 * Guest mode, saving templates and entries to localstorage
 * ✅~~app is deployed~~
-* a11y: color contrast, keyboard navigation with shortcuts
+* a11y:  
+   * color contrast
+   * full keyboard navigation with shortcuts, if necessary
+   * semantic and explanatory html
 
 ## Iteration 2 
 
