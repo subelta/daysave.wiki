@@ -35,6 +35,8 @@ What can the app do:
    * more colors
 * Performance improvement with Google Lighthouse and other tools
 
+## Iteration 3
+* Search
 
   
    
