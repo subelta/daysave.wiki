@@ -4,7 +4,7 @@ What can the app do:
 * Ability to create simple templates for text-only entries (markdown and attachments upload, if you can)
 * Ability to create entries for templates 
    * heading is current day by default
-* Ability to edit entries if pencil button pressed
+* Ability to edit entries by pressing anywhere on text
 * Ability to edit template name and color
 * Ability to delete the template with all it's entries
 * Ability to delete individual entries
