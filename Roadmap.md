@@ -27,6 +27,7 @@ What can the app do:
   * font properties
   * objects like tables)
 * Template description
+* Warning popups on delete
 * Show last changes date
 * Entry preview text (if first in entry comes table or other not convertable to text entity, write (for table) 'table smth')
 * entry preview images
