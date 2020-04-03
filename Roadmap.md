@@ -8,6 +8,7 @@ What can the app do:
 * Ability to delete the template with all it's entries
 * Ability to delete individual entries
 * Ability to choose color system by main colors from limited amount
+* Entry preview text
 * Guest mode, saving templates and entries to localstorage
 * ✅app is deployed
 * a11y:  
