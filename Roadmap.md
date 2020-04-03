@@ -14,11 +14,12 @@
 
 ## Iteration 2 
 
-* Authentification: 
+* Authentication: 
    * If guest created something, he can save it in his account by creating one
    * login and sign up pages (or windows)
 * Backend, database
 * Smarter editor
+* Template description
 * Show last changes date
 * Entry preview text (if first in entry comes table or other not convertable to text entity, write (for table) 'table smth')
 * enhance style theme picking
