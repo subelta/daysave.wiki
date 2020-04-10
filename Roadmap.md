@@ -28,7 +28,9 @@ What can the app do:
   * objects like tables)
 * Template description
 * Warning popups on delete
-* Show last changes date
+* changes date
+  * show in entry
+  * bump the entry upwards on change
 * Entry preview text (if first in entry comes table or other not convertable to text entity, write (for table) 'table smth')
 * entry preview images
   * Attached images
