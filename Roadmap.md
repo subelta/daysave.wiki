@@ -22,6 +22,7 @@ What can the app do:
 * Authentication: 
    * If guest created something, he can save it in his account by creating one
    * login and sign up pages (or windows)
+* smooth loading
 * Smarter editor
   * attached images
   * font properties
@@ -34,8 +35,8 @@ What can the app do:
 * Entry preview text (if first in entry comes table or other not convertable to text entity, write (for table) 'table smth')
 * entry preview images
   * Attached images
-  * auto generated images from the color theme
-* enhance style theme picking
+  * auto generated images from the color theme (optional)
+* enhance style theme picking (optional)
    * more colors
 * Performance improvement with Google Lighthouse and other tools
 
