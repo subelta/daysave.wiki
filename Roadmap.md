@@ -1,7 +1,7 @@
 ## Iteration 1
 
 What can the app do:
-* Ability to create simple templates for text-only entries (markdown and attachments upload, if you can)
+* Ability to create simple templates for text-only entries (optional markdown and attachments upload support)
 * Ability to create entries for templates 
    * heading is current day by default
 * Ability to edit entries by pressing anywhere on text
