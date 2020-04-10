@@ -38,7 +38,9 @@ What can the app do:
   * auto generated images from the color theme (optional)
 * enhance style theme picking (optional)
    * more colors
-* Performance improvement with Google Lighthouse and other tools
+* Performance improvement
+  * Google Lighthouse and other tools
+  * fonts download
 
 ## Iteration 3
 * Search
