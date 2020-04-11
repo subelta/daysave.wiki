@@ -44,6 +44,7 @@ What can the app do:
 
 ## Iteration 3
 * Search
+* some kind of tags or global variables
 
   
    
