@@ -19,6 +19,7 @@ What can the app do:
 
 ## Iteration 2 
 
+* ability to open entry on full screen
 * Authentication: 
    * If guest created something, he can save it in his account by creating one
    * login and sign up pages (or windows)
