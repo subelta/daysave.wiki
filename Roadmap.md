@@ -5,7 +5,7 @@ What can the app do:
   1. input template name -> Enter
   2. pick a color theme -> Enter
   3. input text content of template entry
-  * simple text editor with font sizes, font-weight, font-style, colors, and lists
+  * simple text editor with multiple headings, bold, italic, undeline, colors, and lists
 * Ability to create entries for templates 
    * heading is current day by default
 * Ability to edit entries by pressing anywhere on text
